@@ -27,3 +27,9 @@ cd mcp_server
 .venv/scripts/activate
 fastmcp dev inspector server.py
 ```
+
+Default ADK endpoint:
+
+```text
+http://localhost:8000/dev-ui/
+```
