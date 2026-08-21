@@ -1,0 +1,28 @@
+{
+  "name": "business_risk_agent",
+  "description": "Assesses business risk and impact from Jira evidence",
+  "url": "http://127.0.0.1:8000/a2a/business_risk_agent",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "business_risk_agent",
+      "name": "Business Risk Agent",
+      "description": "Assesses business risk and impact from Jira evidence",
+      "tags": [
+        "business_risk_agent"
+      ]
+    }
+  ]
+}

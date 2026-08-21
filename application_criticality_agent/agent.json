@@ -1,0 +1,28 @@
+{
+  "name": "application_criticality_agent",
+  "description": "Assesses application criticality from Jira evidence",
+  "url": "http://127.0.0.1:8000/a2a/application_criticality_agent",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "application_criticality_agent",
+      "name": "Application Criticality Agent",
+      "description": "Assesses application criticality from Jira evidence",
+      "tags": [
+        "application_criticality_agent"
+      ]
+    }
+  ]
+}

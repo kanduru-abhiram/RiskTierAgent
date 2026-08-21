@@ -1,0 +1,6 @@
+name: feature_change_agent
+model: gemini-3.1-flash-lite
+description: Analyzes the change represented by a Jira release/change request for the Risk Tier capstone.
+entrypoint: agent.py
+skill: skills/SKILL.md
+mcp_url_env: JIRA_MCP_URL

@@ -1,0 +1,4 @@
+name: business_risk_agent
+model: gemini-3.1-flash-lite
+description: Assess business consequences of a Jira change, including customer, financial, continuity, compliance, and reputational impact.
+entrypoint: agent:root_agent

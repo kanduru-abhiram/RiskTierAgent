@@ -1,0 +1,28 @@
+{
+  "name": "historical_execution_agent",
+  "description": "Assesses historical execution evidence from Jira",
+  "url": "http://127.0.0.1:8000/a2a/historical_execution_agent",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "historical_execution_agent",
+      "name": "Historical Execution Agent",
+      "description": "Assesses historical execution evidence from Jira",
+      "tags": [
+        "historical_execution_agent"
+      ]
+    }
+  ]
+}

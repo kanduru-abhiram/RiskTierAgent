@@ -1,0 +1,28 @@
+{
+  "name": "feature_change_agent",
+  "description": "Analyzes the nature and breadth of Jira feature changes",
+  "url": "http://127.0.0.1:8000/a2a/feature_change_agent",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "feature_change_agent",
+      "name": "Feature Change Agent",
+      "description": "Analyzes the nature and breadth of Jira feature changes",
+      "tags": [
+        "feature_change_agent"
+      ]
+    }
+  ]
+}

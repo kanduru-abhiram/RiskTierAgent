@@ -1,0 +1,4 @@
+name: application_criticality_agent
+model: gemini-3.1-flash-lite
+description: Assess the criticality of the application or system affected by a Jira issue.
+entrypoint: agent:root_agent

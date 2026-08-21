@@ -1,0 +1,4 @@
+name: historical_execution_agent
+model: gemini-3.1-flash-lite
+description: Assess historical Jira execution evidence relevant to a change, including defects, rework, release outcomes, and prior similar work.
+entrypoint: agent:root_agent
