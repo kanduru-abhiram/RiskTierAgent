@@ -1,11 +1,9 @@
-# Generic Jira MCP - Phase 0 Pagination Update
+# Generic Jira MCP Server
 
-This is the same lightweight Phase 0 MCP server, with only generic Jira pagination/count support added.
-
-## No reinstall required
+This is a Jira MCP server, having generic Jira pagination/count support.
 Use your existing virtual environment and dependencies.
 
-## Run exactly as before
+## Running Terminal Commands
 From the `mcp_server` folder:
 
 ```vscode terminal
@@ -20,4 +18,10 @@ Default MCP endpoint:
 
 ```text
 http://localhost:9000/mcp
+```
+
+Default MCP Inspector:
+
+```text
+http://127.0.0.1:6274
 ```
